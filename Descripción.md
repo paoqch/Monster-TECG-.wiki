@@ -1,1 +1,0 @@
-Monster TECG! es un juego de cartas de invocación de monstruos mediante el cual se busca la derrota de un contrincante por medio de diversos ataques para así disminuir la vida del oponente y lograr el gane del juego, este juego se manejará en una modalidad 1v1.
