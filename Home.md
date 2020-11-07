@@ -1,1 +1,1 @@
-Welcome to the Monster-TECG- wiki!
+Bienvenido al juego Monster-TECG- wiki!
